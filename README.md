@@ -40,6 +40,19 @@ This project uses three CSV datasets:
 Washington county boundaries are retrieved from the
 Washington State Department of Transportation using GeoPandas.
 
+### Dataset Setup
+
+All three datasets are included in `datasets.zip`.
+Extract the ZIP file before running the analysis:
+
+```bash
+unzip datasets.zip
+```
+
+Keep the extracted CSV files in the same directory
+as the Python files.
+
+
 ## Project Files
 
 - `analysis.py`: Runs the research analyses and generates
